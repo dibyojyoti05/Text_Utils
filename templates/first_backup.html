@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>hello i am django</title>
+</head>
+<body>
+   <h1>this is my first page</h1>
+<form action='/removepunc' method='get'>
+    <textarea name = text style="width: 1239px; height: 227px;" placeholder="enter your text for analyzment...."></textarea>
+    <input type="checkbox" name="removepunc">Remove punctuations
+    <input type="checkbox" name="capitalize">Capitalize the words
+    <input type="checkbox" name="newlineremover">Remove the newline
+    <input type="checkbox" name="spaceremover">Remove space
+    <input type="checkbox" name="wordcounter">count total word
+    <button type="submit">analyze it</button>
+</form>
+</body>
+</html>
